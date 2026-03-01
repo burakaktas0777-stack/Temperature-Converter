@@ -3,20 +3,32 @@ using namespace std;
 
 int main (){
     
-    int temp;
-    cout<<"please enter the temperature: ";
-    cin>>temp;
+    double temp;
+    char unit;
+    cout<<"*******TEMPERATURE CONVERTER*******\n";
+    cout<<"C=Celcius\n";
+    cout<<"F=Fahreneit\n";
+    cout<<"What unit would you like to convert to: ";
+    cin>>unit;
 
-    if(temp>0 && temp<30){
-        cout<<"temperature is good!";
+    if(unit=='C' || unit=='c'){
+        cout<<"Please enter your temperature: ";
+        cin>>temp;
+        temp= (temp-32)/1.8;
+        cout<<"Temperature is: "<<temp<<"C\n";
+    }
+    else if(unit=='F'|| unit=='f'){
+        cout<<"Please enter your temperature: ";
+        cin>>temp;
+        temp=(1.8*temp)+32;
+        cout<<"Temperature is: "<<temp<<"F\n";
     }
     else{
-        cout<<"temptetaure is bad!";
+        cout<<"please enter in only C or F!'\n";
     }
+
     
     
-    
-    
-    
+    cout<<"***********************************";
     return 0;
 }
